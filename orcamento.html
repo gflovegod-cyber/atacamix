@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicite um orçamento na Atacamix. Preencha o formulário e receba uma proposta personalizada para suas embalagens.">
+    <title>Solicitar Orçamento - Atacamix</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix - Embalagens de Qualidade" style="max-width: 200px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'; this.nextElementSibling.nextElementSibling.style.display='inline';">
+                        <span class="logo-icon" style="display: none;">📦</span>
+                        <span class="logo-text" style="display: none;">ATACAMIX</span>
+                    </a>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html" class="btn-nav active">Orçamento</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Solicitar Orçamento</h1>
+            <p>Preencha o formulário e receba uma proposta personalizada</p>
+        </div>
+    </section>
+
+    <!-- Formulário de Orçamento -->
+    <section class="orcamento-section">
+        <div class="container">
+            <div class="orcamento-wrapper">
+                <div class="orcamento-info">
+                    <h2>Por que solicitar um orçamento?</h2>
+                    <ul class="beneficios-list">
+                        <li>
+                            <strong>Proposta personalizada</strong><br>
+                            Receba uma proposta feita especialmente para suas necessidades
+                        </li>
+                        <li>
+                            <strong>Preços competitivos</strong><br>
+                            O melhor custo-benefício do mercado
+                        </li>
+                        <li>
+                            <strong>Resposta rápida</strong><br>
+                            Retornamos em até 24 horas úteis
+                        </li>
+                        <li>
+                            <strong>Sem compromisso</strong><br>
+                            Solicite sem nenhuma obrigação de compra
+                        </li>
+                    </ul>
+                    <div class="orcamento-destaque">
+                        <p><strong>Dúvidas?</strong> Entre em contato pelo WhatsApp:</p>
+                        <a href="https://wa.me/551934444444" class="btn btn-accent" target="_blank">Falar no WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="orcamento-form-wrapper">
+                    <form class="orcamento-form" id="orcamentoForm">
+                        <h2>Dados do Cliente</h2>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nome">Nome completo *</label>
+                                <input type="text" id="nome" name="nome" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="empresa">Empresa</label>
+                                <input type="text" id="empresa" name="empresa">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telefone">Telefone/WhatsApp *</label>
+                                <input type="tel" id="telefone" name="telefone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="endereco">Endereço completo *</label>
+                            <input type="text" id="endereco" name="endereco" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cidade">Cidade *</label>
+                                <input type="text" id="cidade" name="cidade" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="estado">Estado *</label>
+                                <select id="estado" name="estado" required>
+                                    <option value="">Selecione</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="MG">Minas Gerais</option>
+                                    <option value="ES">Espírito Santo</option>
+                                    <option value="PR">Paraná</option>
+                                    <option value="SC">Santa Catarina</option>
+                                    <option value="RS">Rio Grande do Sul</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="cep">CEP *</label>
+                                <input type="text" id="cep" name="cep" required>
+                            </div>
+                        </div>
+
+                        <h2>Informações do Pedido</h2>
+
+                        <div class="form-group">
+                            <label for="produto">Produto de interesse *</label>
+                            <select id="produto" name="produto" required>
+                                <option value="">Selecione um produto</option>
+                                <optgroup label="Sacolas Plásticas">
+                                    <option value="sacola-p">Sacola Plástica - Tamanho P</option>
+                                    <option value="sacola-m">Sacola Plástica - Tamanho M</option>
+                                    <option value="sacola-g">Sacola Plástica - Tamanho G</option>
+                                    <option value="sacola-personalizada">Sacola Personalizada</option>
+                                </optgroup>
+                                <optgroup label="Envelopes">
+                                    <option value="envelope-padrao">Envelope Padrão</option>
+                                    <option value="envelope-bolha">Envelope com Bolha</option>
+                                    <option value="envelope-plastico">Envelope Plástico</option>
+                                    <option value="envelope-personalizado">Envelope Personalizado</option>
+                                </optgroup>
+                                <optgroup label="Outros">
+                                    <option value="caixas">Caixas de Papelão</option>
+                                    <option value="filme">Filme Plástico</option>
+                                    <option value="outro">Outro produto</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quantidade">Quantidade aproximada *</label>
+                            <input type="text" id="quantidade" name="quantidade" placeholder="Ex: 1000 unidades" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="personalizacao">Deseja personalização?</label>
+                            <select id="personalizacao" name="personalizacao">
+                                <option value="nao">Não</option>
+                                <option value="sim">Sim, com logo/marca</option>
+                                <option value="duvida">Tenho dúvidas</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prazo">Prazo de entrega desejado</label>
+                            <input type="text" id="prazo" name="prazo" placeholder="Ex: 15 dias">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="observacoes">Observações adicionais</label>
+                            <textarea id="observacoes" name="observacoes" rows="4" placeholder="Informe detalhes sobre seu pedido, necessidades especiais, etc."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="termos" required>
+                                <span>Li e aceito a <a href="#" target="_blank">política de privacidade</a> *</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">Enviar solicitação de orçamento</button>
+                        
+                        <p class="form-note">* Campos obrigatórios. Seus dados estão seguros conosco.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix" style="max-width: 100%;">
+                    </div>
+                    <h3>Atacamix</h3>
+                    <p>Embalagens de qualidade para seu negócio crescer.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>
+                            <strong>Endereço:</strong><br>
+                            Rua das Madressilvas, 115<br>
+                            Jardim das Bandeiras<br>
+                            Campinas - SP, CEP: 13050-073
+                        </li>
+                        <li>
+                            <strong>WhatsApp:</strong><br>
+                            <a href="https://wa.me/551934444444" target="_blank">(19) 3444-4444</a>
+                        </li>
+                        <li>
+                            <strong>E-mail:</strong><br>
+                            <a href="mailto:contato@atacamix.com">contato@atacamix.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html">Orçamento</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>CNPJ: 50.445.934/0001-05 | Mavi Comércio de Impressos Gráficos e Papelaria Ltda. (Atacamix). © 2024. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Fixo -->
+    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/>
+        </svg>
+        <span>Fale conosco</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

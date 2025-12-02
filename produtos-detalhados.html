@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descrição completa dos produtos Atacamix. Saiba tudo sobre nossas sacolas e envelopes, personalização, benefícios e qualidade.">
+    <title>Produtos Detalhados - Atacamix</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .produto-detalhado-section {
+            padding: 3rem 0;
+        }
+        .produto-detalhado-section h2 {
+            font-family: var(--font-heading);
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            margin-top: 3rem;
+        }
+        .produto-detalhado-section h2:first-child {
+            margin-top: 0;
+        }
+        .produto-detalhado-section h3 {
+            font-family: var(--font-heading);
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            margin-top: 2rem;
+        }
+        .produto-detalhado-section p {
+            line-height: 1.8;
+            color: var(--medium);
+            margin-bottom: 1rem;
+        }
+        .produto-detalhado-section ul {
+            margin: 1rem 0;
+            padding-left: 2rem;
+        }
+        .produto-detalhado-section li {
+            margin-bottom: 0.5rem;
+            line-height: 1.8;
+            color: var(--medium);
+        }
+        .destaque-box {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border-left: 4px solid var(--primary);
+        }
+        .destaque-box h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+        .especificacao-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .especificacao-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .especificacao-card h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-heading);
+        }
+        .processo-lista {
+            counter-reset: processo;
+            list-style: none;
+            padding: 0;
+        }
+        .processo-lista li {
+            counter-increment: processo;
+            margin-bottom: 2rem;
+            padding-left: 3rem;
+            position: relative;
+        }
+        .processo-lista li::before {
+            content: counter(processo);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-family: var(--font-heading);
+        }
+        .beneficio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .beneficio-card {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+        }
+        .beneficio-card h4 {
+            color: white;
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+        .beneficio-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .beneficio-card li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .beneficio-card li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix - Embalagens de Qualidade" style="max-width: 200px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'; this.nextElementSibling.nextElementSibling.style.display='inline';">
+                        <span class="logo-icon" style="display: none;">📦</span>
+                        <span class="logo-text" style="display: none;">ATACAMIX</span>
+                    </a>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="produtos-detalhados.html" class="active">Produtos Detalhados</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html" class="btn-nav">Orçamento</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Produtos Detalhados</h1>
+            <p>Conheça em detalhes nossos produtos, especificações e benefícios</p>
+        </div>
+    </section>
+
+    <!-- Conteúdo Detalhado -->
+    <section class="produto-detalhado-section">
+        <div class="container" style="max-width: 1000px;">
+            
+            <!-- 1. Tipos de Produtos -->
+            <h2>1. Tipos de Sacolas e Envelopes que Comercializamos</h2>
+            
+            <h3>Sacolas Plásticas</h3>
+            <p>A Atacamix oferece uma linha completa de sacolas plásticas para atender desde pequenos lojistas até grandes empresas. Nossas sacolas são fabricadas com polietileno de alta densidade (PEAD), material reconhecido por sua resistência, durabilidade e capacidade de proteger produtos contra umidade e impactos.</p>
+            
+            <div class="especificacao-grid">
+                <div class="especificacao-card">
+                    <h4>Sacolas Tradicionais</h4>
+                    <p>O modelo mais comum e versátil, ideal para uso geral em lojas, supermercados, farmácias e estabelecimentos comerciais.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Sacolas com Alça</h4>
+                    <p>Versão ergonômica que oferece maior conforto no transporte, com alças reforçadas para suportar o peso adequado.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Sacolas Reforçadas</h4>
+                    <p>Desenvolvidas especialmente para produtos pesados ou que exigem maior proteção, com espessura aumentada.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Sacolas Personalizadas</h4>
+                    <p>Com a identidade visual da sua marca impressa, transformam cada embalagem em uma ferramenta de marketing.</p>
+                </div>
+            </div>
+
+            <h3>Envelopes para Postagem</h3>
+            <p>Nossa linha de envelopes foi desenvolvida pensando especialmente no mercado de e-commerce e empresas que precisam enviar produtos ou documentos com segurança e profissionalismo.</p>
+            
+            <div class="especificacao-grid">
+                <div class="especificacao-card">
+                    <h4>Envelopes de Papel Kraft</h4>
+                    <p>Fabricados com papel kraft de alta qualidade, são resistentes e ideais para envio de documentos e produtos leves.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Envelopes com Bolha</h4>
+                    <p>Combinação de papel kraft externo com plástico bolha interno, garantindo proteção contra impactos para produtos frágeis.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Envelopes Plásticos</h4>
+                    <p>Desenvolvidos para produtos que precisam de proteção contra umidade, selados hermeticamente.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Envelopes Personalizados</h4>
+                    <p>Com impressão da sua marca, transformam cada entrega em uma oportunidade de fortalecer sua presença no mercado.</p>
+                </div>
+            </div>
+
+            <!-- 2. Tamanhos, Cores, Espessuras -->
+            <h2>2. Tamanhos, Cores, Espessuras e Finalidades</h2>
+
+            <h3>Sacolas Plásticas - Especificações Completas</h3>
+            
+            <div class="destaque-box">
+                <h4>Tamanhos Disponíveis</h4>
+                <ul>
+                    <li><strong>Extra Pequena (15cm x 20cm):</strong> Até 2kg - 20 micras - Produtos pequenos, lojas especializadas</li>
+                    <li><strong>Pequena (20cm x 30cm):</strong> Até 5kg - 25 micras - Farmácias, lojas de conveniência</li>
+                    <li><strong>Média (30cm x 40cm):</strong> Até 10kg - 30 micras - Supermercados, varejo em geral</li>
+                    <li><strong>Grande (40cm x 50cm):</strong> Até 15kg - 35 micras - Compras grandes, produtos volumosos</li>
+                    <li><strong>Extra Grande (50cm x 60cm):</strong> Até 20kg - 40 micras - Produtos grandes, compras em volume</li>
+                    <li><strong>Resistente (35cm x 45cm):</strong> Até 25kg - 50 micras - Produtos pesados, uso industrial</li>
+                </ul>
+            </div>
+
+            <div class="destaque-box">
+                <h4>Cores Disponíveis</h4>
+                <ul>
+                    <li><strong>Transparente:</strong> A opção mais comum e versátil, permite visualizar o produto</li>
+                    <li><strong>Branca:</strong> Elegante e profissional, transmite sofisticação</li>
+                    <li><strong>Personalizada:</strong> Com cores, logotipos e designs conforme sua identidade visual</li>
+                    <li><strong>Cores Especiais:</strong> Sob consulta, dependendo da quantidade e viabilidade</li>
+                </ul>
+            </div>
+
+            <div class="destaque-box">
+                <h4>Espessuras e Aplicações</h4>
+                <ul>
+                    <li><strong>20-25 micras:</strong> Produtos leves, uso único ou de curta duração</li>
+                    <li><strong>30-35 micras:</strong> Mais comum e versátil, excelente equilíbrio entre resistência e custo</li>
+                    <li><strong>40-50 micras:</strong> Produtos pesados, máxima resistência, pode ser reutilizada</li>
+                </ul>
+            </div>
+
+            <h3>Envelopes para Postagem - Especificações</h3>
+            
+            <div class="destaque-box">
+                <h4>Tamanhos Padronizados</h4>
+                <ul>
+                    <li><strong>PP (12cm x 17cm):</strong> Documentos pequenos, cartões, correspondências leves</li>
+                    <li><strong>P (16cm x 22cm):</strong> Documentos, cartas, produtos pequenos</li>
+                    <li><strong>M (22cm x 32cm):</strong> E-commerce, produtos médios, uso mais frequente</li>
+                    <li><strong>G (32cm x 45cm):</strong> Produtos maiores, documentos especiais</li>
+                    <li><strong>GG (40cm x 55cm):</strong> Produtos grandes, itens volumosos</li>
+                </ul>
+            </div>
+
+            <!-- 3. Personalização -->
+            <h2>3. Personalização - Como Funciona</h2>
+
+            <p>A Atacamix oferece serviços completos de personalização para transformar suas embalagens em poderosas ferramentas de marketing e fortalecimento da marca.</p>
+
+            <h3>O Que Pode Ser Personalizado</h3>
+            <ul>
+                <li><strong>Logotipos e Marcas:</strong> Sua marca impressa com alta qualidade, garantindo reconhecimento imediato</li>
+                <li><strong>Cores e Design:</strong> Crie embalagens que reflitam exatamente a identidade visual da sua empresa</li>
+                <li><strong>Textos e Informações:</strong> Adicione textos promocionais, informações de contato ou qualquer mensagem</li>
+                <li><strong>Tamanhos Especiais:</strong> Desenvolvemos sacolas ou envelopes sob medida para suas necessidades</li>
+            </ul>
+
+            <h3>Processo de Personalização</h3>
+            <ol class="processo-lista">
+                <li>
+                    <strong>Consulta Inicial:</strong> Nossa equipe entra em contato para entender suas necessidades específicas. Discutimos design, cores, tamanhos, quantidade e prazo.
+                </li>
+                <li>
+                    <strong>Desenvolvimento do Projeto:</strong> Nossos parceiros especializados desenvolvem o projeto gráfico conforme suas especificações. Você recebe uma prova visual para aprovação.
+                </li>
+                <li>
+                    <strong>Aprovação:</strong> Após sua aprovação do design, iniciamos o processo de produção. Qualquer ajuste pode ser feito nesta etapa.
+                </li>
+                <li>
+                    <strong>Produção:</strong> Com o projeto aprovado, iniciamos a fabricação. Todo o processo é acompanhado e você é mantido informado.
+                </li>
+                <li>
+                    <strong>Entrega:</strong> As embalagens personalizadas são entregues no prazo combinado, prontas para uso.
+                </li>
+            </ol>
+
+            <div class="destaque-box">
+                <h4>Requisitos e Condições</h4>
+                <ul>
+                    <li><strong>Quantidade Mínima:</strong> Sacolas: 1.000 unidades | Envelopes: 500 unidades (podendo variar)</li>
+                    <li><strong>Prazo de Produção:</strong> Geralmente entre 15 a 30 dias úteis após aprovação do design</li>
+                    <li><strong>Arquivos:</strong> Solicitamos arquivos em alta resolução (PDF, AI, EPS) com o design finalizado</li>
+                    <li><strong>Investimento:</strong> Varia conforme quantidade, complexidade e especificações - cada projeto recebe orçamento personalizado</li>
+                </ul>
+            </div>
+
+            <!-- 4. Benefícios -->
+            <h2>4. Benefícios para Lojistas e Empresas</h2>
+
+            <h3>Benefícios Imediatos</h3>
+            <div class="beneficio-grid">
+                <div class="beneficio-card">
+                    <h4>Proteção dos Produtos</h4>
+                    <p>Nossas embalagens protegem seus produtos durante transporte, armazenamento e manuseio, reduzindo perdas por danos e melhorando a satisfação do cliente.</p>
+                </div>
+                <div class="beneficio-card">
+                    <h4>Imagem Profissional</h4>
+                    <p>Embalagens de qualidade transmitem profissionalismo e cuidado, fortalecendo a percepção positiva da sua marca e aumentando a confiança dos consumidores.</p>
+                </div>
+                <div class="beneficio-card">
+                    <h4>Experiência do Cliente</h4>
+                    <p>Uma boa embalagem faz parte da experiência de compra. Clientes que recebem produtos bem embalados têm maior probabilidade de voltar a comprar.</p>
+                </div>
+            </div>
+
+            <h3>Benefícios Estratégicos</h3>
+            <ul>
+                <li><strong>Marketing e Branding:</strong> Com personalização, cada embalagem se torna uma ferramenta de marketing que aumenta o reconhecimento da marca</li>
+                <li><strong>Diferenciação Competitiva:</strong> Embalagens de qualidade podem ser o diferencial que faz o cliente escolher você</li>
+                <li><strong>Economia de Custos:</strong> Trabalhando com atacado, você obtém preços competitivos e reduz custos operacionais</li>
+                <li><strong>Eficiência Operacional:</strong> Embalagens práticas e fáceis de usar agilizam o processo, economizando tempo e melhorando produtividade</li>
+            </ul>
+
+            <h3>Benefícios por Segmento</h3>
+            <div class="especificacao-grid">
+                <div class="especificacao-card">
+                    <h4>Para Lojistas</h4>
+                    <ul>
+                        <li>Apresentação profissional</li>
+                        <li>Proteção durante transporte</li>
+                        <li>Ferramenta de marketing</li>
+                        <li>Economia com atacado</li>
+                        <li>Variedade de tamanhos</li>
+                    </ul>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Para E-commerce</h4>
+                    <ul>
+                        <li>Envelopes adequados para postagem</li>
+                        <li>Proteção durante transporte</li>
+                        <li>Redução de devoluções</li>
+                        <li>Experiência positiva</li>
+                        <li>Opções de personalização</li>
+                    </ul>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Para Empresas</h4>
+                    <ul>
+                        <li>Soluções sob medida</li>
+                        <li>Volume adequado</li>
+                        <li>Qualidade consistente</li>
+                        <li>Parceria estratégica</li>
+                        <li>Suporte personalizado</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 5. Processo de Fabricação -->
+            <h2>5. Processo de Fabricação, Seleção e Compra</h2>
+
+            <h3>Nossa Abordagem à Qualidade</h3>
+            <p>A Atacamix trabalha com uma rede cuidadosamente selecionada de fornecedores e fabricantes que compartilham nossos padrões de excelência. Essa abordagem nos permite oferecer a melhor qualidade ao melhor preço, mantendo flexibilidade para atender diferentes necessidades.</p>
+
+            <h3>Processo de Seleção de Fornecedores</h3>
+            <ul>
+                <li><strong>Critérios Rigorosos:</strong> Selecionamos fornecedores com base em qualidade dos materiais, processos de produção, certificações, histórico de entrega e compromisso com prazos</li>
+                <li><strong>Avaliação Contínua:</strong> Fazemos avaliações regulares para garantir que os padrões de qualidade sejam mantidos, incluindo inspeções e testes</li>
+                <li><strong>Parcerias Estratégicas:</strong> Desenvolvemos parcerias de longo prazo que nos permitem negociar melhores condições e garantir qualidade consistente</li>
+            </ul>
+
+            <h3>Controle de Qualidade</h3>
+            <ul>
+                <li><strong>Inspeção na Recepção:</strong> Todos os produtos passam por inspeção verificando dimensões, espessura, resistência e conformidade</li>
+                <li><strong>Testes de Resistência:</strong> Realizamos testes práticos para garantir que as embalagens atendem às especificações de capacidade</li>
+                <li><strong>Controle de Lote:</strong> Cada lote é identificado e rastreado, garantindo rastreabilidade e resolução rápida de questões</li>
+            </ul>
+
+            <h3>Processo de Compra e Estoque</h3>
+            <ul>
+                <li><strong>Gestão Inteligente:</strong> Mantemos estoque estratégico dos produtos mais demandados, garantindo disponibilidade imediata</li>
+                <li><strong>Negociação de Preços:</strong> Nossa capacidade de compra em volume nos permite negociar condições favoráveis, benefício repassado aos clientes</li>
+                <li><strong>Flexibilidade:</strong> Trabalhamos com diferentes fornecedores para diferentes necessidades, oferecendo a melhor solução para cada caso</li>
+            </ul>
+
+            <!-- 6. Certificações e Qualidade -->
+            <h2>6. Certificações, Testes de Qualidade e Diferenciais Ambientais</h2>
+
+            <h3>Certificações e Conformidade</h3>
+            <ul>
+                <li><strong>Conformidade com Normas:</strong> Nossos produtos atendem às normas técnicas brasileiras aplicáveis ao setor de embalagens</li>
+                <li><strong>Qualidade dos Materiais:</strong> Materiais de origem certificada que atendem aos padrões de qualidade estabelecidos</li>
+                <li><strong>Segurança Alimentar:</strong> Para aplicações com contato com alimentos, nossos produtos atendem aos requisitos de segurança alimentar</li>
+            </ul>
+
+            <h3>Testes de Qualidade Realizados</h3>
+            <div class="especificacao-grid">
+                <div class="especificacao-card">
+                    <h4>Teste de Resistência</h4>
+                    <p>Testes práticos de carga para garantir que cada embalagem suporta o peso especificado, incluindo testes de alça e integridade estrutural.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Teste de Espessura</h4>
+                    <p>Verificação da espessura real dos materiais através de equipamentos de medição precisos para garantir conformidade.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Teste de Selagem</h4>
+                    <p>Testes de qualidade da selagem para garantir que não haja vazamentos ou aberturas acidentais durante o uso.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Teste de Impressão</h4>
+                    <p>Para produtos personalizados, testamos resistência à água, fricção e exposição à luz, garantindo durabilidade da marca.</p>
+                </div>
+                <div class="especificacao-card">
+                    <h4>Teste de Transporte</h4>
+                    <p>Testes simulando condições de transporte para garantir que as embalagens protegem adequadamente os produtos durante o envio.</p>
+                </div>
+            </div>
+
+            <h3>Diferenciais Ambientais</h3>
+            <div class="destaque-box">
+                <h4>Compromisso Ambiental</h4>
+                <ul>
+                    <li><strong>Materiais Recicláveis:</strong> Todas as nossas embalagens são recicláveis, contribuindo para a economia circular</li>
+                    <li><strong>Otimização de Materiais:</strong> Trabalhamos com fornecedores que utilizam processos otimizados, reduzindo desperdício</li>
+                    <li><strong>Durabilidade e Reutilização:</strong> Embalagens duráveis podem ser reutilizadas várias vezes, reduzindo impacto ambiental</li>
+                    <li><strong>Consciência Ambiental:</strong> Incentivamos uso consciente, reutilização quando possível e reciclagem adequada</li>
+                    <li><strong>Alternativas Sustentáveis:</strong> Estamos atentos a novas tecnologias e materiais mais sustentáveis</li>
+                    <li><strong>Educação:</strong> Fornecemos orientações sobre uso consciente e descarte adequado das embalagens</li>
+                </ul>
+            </div>
+
+            <!-- CTA Final -->
+            <div class="cta-sobre" style="margin-top: 4rem;">
+                <h2>Pronto para Encontrar a Embalagem Ideal?</h2>
+                <p>A Atacamix oferece muito mais do que simples embalagens. Oferecemos soluções completas que protegem seus produtos, fortalecem sua marca e melhoram a experiência dos seus clientes.</p>
+                <div class="cta-buttons">
+                    <a href="orcamento.html" class="btn btn-primary">Solicitar orçamento</a>
+                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos." class="btn btn-accent" target="_blank">Falar no WhatsApp</a>
+                    <a href="catalogo-completo.html" class="btn btn-secondary">Ver catálogo completo</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix" style="max-width: 100%;">
+                    </div>
+                    <h3>Atacamix</h3>
+                    <p>Embalagens de qualidade para seu negócio crescer.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>
+                            <strong>Endereço:</strong><br>
+                            Rua das Madressilvas, 115<br>
+                            Jardim das Bandeiras<br>
+                            Campinas - SP, CEP: 13050-073
+                        </li>
+                        <li>
+                            <strong>WhatsApp:</strong><br>
+                            <a href="https://wa.me/551934444444" target="_blank">(19) 3444-4444</a>
+                        </li>
+                        <li>
+                            <strong>E-mail:</strong><br>
+                            <a href="mailto:contato@atacamix.com">contato@atacamix.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="produtos-detalhados.html">Produtos Detalhados</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html">Orçamento</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>CNPJ: 50.445.934/0001-05 | Mavi Comércio de Impressos Gráficos e Papelaria Ltda. (Atacamix). © 2024. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Fixo -->
+    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/>
+        </svg>
+        <span>Fale conosco</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

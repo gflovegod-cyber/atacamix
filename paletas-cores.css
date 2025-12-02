@@ -1,0 +1,122 @@
+/**
+ * PALETAS DE CORES - ATACAMIX
+ * Arquivo CSS com todas as paletas sugeridas
+ */
+
+:root {
+  /* ============================================
+     PALETA 1: PROFISSIONAL & CONFIÁVEL (RECOMENDADA)
+     ============================================ */
+  --paleta1-primary: #1E3A5F;
+  --paleta1-secondary: #4A90E2;
+  --paleta1-accent: #FF6B35;
+  --paleta1-dark: #2C3E50;
+  --paleta1-medium: #7F8C8D;
+  --paleta1-light: #ECF0F1;
+  --paleta1-white: #FFFFFF;
+
+  /* ============================================
+     PALETA 2: MODERNA & SUSTENTÁVEL
+     ============================================ */
+  --paleta2-primary: #27AE60;
+  --paleta2-secondary: #16A085;
+  --paleta2-accent: #F39C12;
+  --paleta2-dark: #34495E;
+  --paleta2-medium: #95A5A6;
+  --paleta2-light: #F8F9FA;
+  --paleta2-white: #FFFFFF;
+
+  /* ============================================
+     PALETA 3: PREMIUM & ELEGANTE
+     ============================================ */
+  --paleta3-primary: #0A2540;
+  --paleta3-secondary: #D4AF37;
+  --paleta3-accent: #FF6B6B;
+  --paleta3-dark: #1A1A1A;
+  --paleta3-medium: #6C757D;
+  --paleta3-light: #F5F5DC;
+  --paleta3-white: #FFFFFF;
+}
+
+/* ============================================
+   APLICAÇÃO DA PALETA RECOMENDADA (PALETA 1)
+   ============================================ */
+
+/* Cores principais */
+.primary-color { color: var(--paleta1-primary); }
+.secondary-color { color: var(--paleta1-secondary); }
+.accent-color { color: var(--paleta1-accent); }
+
+/* Backgrounds */
+.bg-primary { background-color: var(--paleta1-primary); }
+.bg-secondary { background-color: var(--paleta1-secondary); }
+.bg-accent { background-color: var(--paleta1-accent); }
+.bg-light { background-color: var(--paleta1-light); }
+.bg-white { background-color: var(--paleta1-white); }
+
+/* Textos */
+.text-dark { color: var(--paleta1-dark); }
+.text-medium { color: var(--paleta1-medium); }
+.text-light { color: var(--paleta1-light); }
+
+/* Botões */
+.btn-primary {
+  background-color: var(--paleta1-primary);
+  color: var(--paleta1-white);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--paleta1-secondary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(30, 58, 95, 0.3);
+}
+
+.btn-accent {
+  background-color: var(--paleta1-accent);
+  color: var(--paleta1-white);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-accent:hover {
+  background-color: #E55A2B;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+/* Cards */
+.card {
+  background: var(--paleta1-white);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+
+/* Links */
+a {
+  color: var(--paleta1-secondary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--paleta1-primary);
+  text-decoration: underline;
+}
+

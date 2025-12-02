@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo completo de embalagens Atacamix. Sacolas plásticas, envelopes para postagem e muito mais. Peça seu orçamento.">
+    <title>Catálogo Completo - Atacamix</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .catalogo-tabela {
+            overflow-x: auto;
+            margin: 2rem 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        thead {
+            background: var(--primary);
+            color: white;
+        }
+        th {
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+            font-family: var(--font-heading);
+        }
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--light);
+        }
+        tbody tr:hover {
+            background: var(--light);
+        }
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+        .tabela-cta {
+            text-align: center;
+            padding: 1rem;
+            background: var(--accent);
+            color: white;
+            font-weight: 600;
+        }
+        .tabela-cta a {
+            color: white;
+            text-decoration: underline;
+        }
+        .info-box {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+        .info-box h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .info-box ul {
+            list-style: disc;
+            padding-left: 1.5rem;
+            margin-top: 1rem;
+        }
+        .info-box li {
+            margin-bottom: 0.5rem;
+            color: var(--medium);
+        }
+        .produto-detalhes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .produto-detalhe-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .produto-detalhe-card h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-heading);
+        }
+        .produto-detalhe-card p {
+            color: var(--medium);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        .produto-detalhe-card strong {
+            color: var(--dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix - Embalagens de Qualidade" style="max-width: 200px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'; this.nextElementSibling.nextElementSibling.style.display='inline';">
+                        <span class="logo-icon" style="display: none;">📦</span>
+                        <span class="logo-text" style="display: none;">ATACAMIX</span>
+                    </a>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html" class="active">Catálogo Completo</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html" class="btn-nav">Orçamento</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Catálogo Completo de Produtos</h1>
+            <p>Embalagens de qualidade para seu negócio. Peça seu orçamento sem compromisso.</p>
+        </div>
+    </section>
+
+    <!-- Catálogo Completo -->
+    <section class="catalogo-section">
+        <div class="container">
+            <!-- Introdução -->
+            <div class="info-box">
+                <h3>Como funciona nosso catálogo</h3>
+                <p>Nossos produtos são comercializados em atacado, com preços que variam conforme a quantidade solicitada. Para receber um orçamento personalizado, basta solicitar através do formulário ou WhatsApp. Trabalhamos com pedidos mínimos que garantem o melhor custo-benefício para você.</p>
+                <p><strong>Não trabalhamos com preços fixos na tabela</strong> - cada cliente recebe uma proposta personalizada baseada em suas necessidades e volume de compra.</p>
+            </div>
+
+            <!-- SACOLAS PLÁSTICAS -->
+            <div class="categoria-produto" id="sacolas">
+                <h2 class="categoria-title">Sacolas Plásticas</h2>
+                <p class="categoria-desc">Sacolas resistentes e duráveis, ideais para proteger seus produtos e impressionar seus clientes. Fabricadas com polietileno de alta qualidade.</p>
+
+                <!-- Tabela de Sacolas -->
+                <div class="catalogo-tabela">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Descrição</th>
+                                <th>Dimensões (L x A)</th>
+                                <th>Espessura</th>
+                                <th>Capacidade</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>SAC-001</strong></td>
+                                <td>Sacola Plástica Extra Pequena</td>
+                                <td>15cm x 20cm</td>
+                                <td>20 micras</td>
+                                <td>Até 2kg</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20SAC-001" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>SAC-002</strong></td>
+                                <td>Sacola Plástica Pequena</td>
+                                <td>20cm x 30cm</td>
+                                <td>25 micras</td>
+                                <td>Até 5kg</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20SAC-002" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>SAC-003</strong></td>
+                                <td>Sacola Plástica Média</td>
+                                <td>30cm x 40cm</td>
+                                <td>30 micras</td>
+                                <td>Até 10kg</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20SAC-003" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>SAC-004</strong></td>
+                                <td>Sacola Plástica Grande</td>
+                                <td>40cm x 50cm</td>
+                                <td>35 micras</td>
+                                <td>Até 15kg</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20SAC-004" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>SAC-005</strong></td>
+                                <td>Sacola Plástica Extra Grande</td>
+                                <td>50cm x 60cm</td>
+                                <td>40 micras</td>
+                                <td>Até 20kg</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20SAC-005" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>SAC-006</strong></td>
+                                <td>Sacola Plástica Resistente (Reforçada)</td>
+                                <td>35cm x 45cm</td>
+                                <td>50 micras</td>
+                                <td>Até 25kg</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20SAC-006" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>SAC-007</strong></td>
+                                <td>Sacola Plástica com Alça</td>
+                                <td>30cm x 40cm</td>
+                                <td>30 micras</td>
+                                <td>Até 10kg</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20SAC-007" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>SAC-008</strong></td>
+                                <td>Sacola Plástica Personalizada</td>
+                                <td>Conforme especificação</td>
+                                <td>Conforme especificação</td>
+                                <td>Conforme especificação</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20Sacola%20Personalizada" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Detalhes Técnicos Sacolas -->
+                <div class="produto-detalhes">
+                    <div class="produto-detalhe-card">
+                        <h4>Características Técnicas</h4>
+                        <p><strong>Material:</strong> Polietileno de Alta Densidade (PEAD)</p>
+                        <p><strong>Cor:</strong> Transparente, branca ou personalizada</p>
+                        <p><strong>Selagem:</strong> Térmica de alta qualidade</p>
+                        <p><strong>Resistência:</strong> Testada e aprovada</p>
+                    </div>
+                    <div class="produto-detalhe-card">
+                        <h4>Vantagens</h4>
+                        <p>✓ Alta resistência e durabilidade</p>
+                        <p>✓ Proteção contra umidade</p>
+                        <p>✓ Ideal para diversos segmentos</p>
+                        <p>✓ Personalização disponível</p>
+                    </div>
+                    <div class="produto-detalhe-card">
+                        <h4>Aplicações</h4>
+                        <p>• Lojas e varejo</p>
+                        <p>• E-commerce</p>
+                        <p>• Supermercados</p>
+                        <p>• Farmácias e drogarias</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ENVELOPES PARA POSTAGEM -->
+            <div class="categoria-produto" id="envelopes">
+                <h2 class="categoria-title">Envelopes para Postagem</h2>
+                <p class="categoria-desc">Envelopes seguros e resistentes, ideais para envio de documentos e produtos. Proteção garantida para suas entregas.</p>
+
+                <!-- Tabela de Envelopes -->
+                <div class="catalogo-tabela">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Descrição</th>
+                                <th>Tamanho</th>
+                                <th>Dimensões (L x A)</th>
+                                <th>Material</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>ENV-PP</strong></td>
+                                <td>Envelope PP (Extra Pequeno)</td>
+                                <td>PP</td>
+                                <td>12cm x 17cm</td>
+                                <td>Papel Kraft 90g</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-PP" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-P</strong></td>
+                                <td>Envelope P (Pequeno)</td>
+                                <td>P</td>
+                                <td>16cm x 22cm</td>
+                                <td>Papel Kraft 90g</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-P" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-M</strong></td>
+                                <td>Envelope M (Médio)</td>
+                                <td>M</td>
+                                <td>22cm x 32cm</td>
+                                <td>Papel Kraft 120g</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-M" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-G</strong></td>
+                                <td>Envelope G (Grande)</td>
+                                <td>G</td>
+                                <td>32cm x 45cm</td>
+                                <td>Papel Kraft 120g</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-G" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-GG</strong></td>
+                                <td>Envelope GG (Extra Grande)</td>
+                                <td>GG</td>
+                                <td>40cm x 55cm</td>
+                                <td>Papel Kraft 150g</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-GG" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-BOLHA-PP</strong></td>
+                                <td>Envelope com Bolha PP</td>
+                                <td>PP</td>
+                                <td>12cm x 17cm</td>
+                                <td>Plástico bolha + Kraft</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-BOLHA-PP" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-BOLHA-P</strong></td>
+                                <td>Envelope com Bolha P</td>
+                                <td>P</td>
+                                <td>16cm x 22cm</td>
+                                <td>Plástico bolha + Kraft</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-BOLHA-P" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-BOLHA-M</strong></td>
+                                <td>Envelope com Bolha M</td>
+                                <td>M</td>
+                                <td>22cm x 32cm</td>
+                                <td>Plástico bolha + Kraft</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-BOLHA-M" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-BOLHA-G</strong></td>
+                                <td>Envelope com Bolha G</td>
+                                <td>G</td>
+                                <td>32cm x 45cm</td>
+                                <td>Plástico bolha + Kraft</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-BOLHA-G" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-PLASTICO</strong></td>
+                                <td>Envelope Plástico Impermeável</td>
+                                <td>M</td>
+                                <td>22cm x 32cm</td>
+                                <td>Plástico PEAD</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20ENV-PLASTICO" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>ENV-PERSONALIZADO</strong></td>
+                                <td>Envelope Personalizado</td>
+                                <td>Conforme especificação</td>
+                                <td>Conforme especificação</td>
+                                <td>Conforme especificação</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20Envelope%20Personalizado" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Detalhes Técnicos Envelopes -->
+                <div class="produto-detalhes">
+                    <div class="produto-detalhe-card">
+                        <h4>Características Técnicas</h4>
+                        <p><strong>Material:</strong> Papel Kraft ou Plástico</p>
+                        <p><strong>Gramatura:</strong> 90g a 150g (Kraft)</p>
+                        <p><strong>Selagem:</strong> Adesiva ou autoadesiva</p>
+                        <p><strong>Resistência:</strong> Testada para transporte</p>
+                    </div>
+                    <div class="produto-detalhe-card">
+                        <h4>Vantagens</h4>
+                        <p>✓ Proteção contra impactos (bolha)</p>
+                        <p>✓ Impermeável (plástico)</p>
+                        <p>✓ Adequado para correios</p>
+                        <p>✓ Personalização disponível</p>
+                    </div>
+                    <div class="produto-detalhe-card">
+                        <h4>Aplicações</h4>
+                        <p>• E-commerce e marketplaces</p>
+                        <p>• Envio de documentos</p>
+                        <p>• Produtos frágeis</p>
+                        <p>• Correspondências comerciais</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- OUTRAS EMBALAGENS -->
+            <div class="categoria-produto" id="outras">
+                <h2 class="categoria-title">Outras Embalagens</h2>
+                <p class="categoria-desc">Ampla variedade de soluções em embalagens para atender todas as necessidades do seu negócio.</p>
+
+                <div class="catalogo-tabela">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Descrição</th>
+                                <th>Especificações</th>
+                                <th>Aplicação</th>
+                                <th>Ação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>CAIXA-P</strong></td>
+                                <td>Caixa de Papelão P</td>
+                                <td>20cm x 15cm x 10cm</td>
+                                <td>Produtos pequenos</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20CAIXA-P" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>CAIXA-M</strong></td>
+                                <td>Caixa de Papelão M</td>
+                                <td>30cm x 25cm x 20cm</td>
+                                <td>Produtos médios</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20CAIXA-M" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>CAIXA-G</strong></td>
+                                <td>Caixa de Papelão G</td>
+                                <td>40cm x 35cm x 30cm</td>
+                                <td>Produtos grandes</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20CAIXA-G" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>FILME-PVC</strong></td>
+                                <td>Filme Plástico PVC</td>
+                                <td>30cm x 100m</td>
+                                <td>Embalagem e proteção</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20FILME-PVC" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>FILME-STRETCH</strong></td>
+                                <td>Filme Stretch</td>
+                                <td>50cm x 200m</td>
+                                <td>Paletização</td>
+                                <td class="tabela-cta">
+                                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20orçamento%20para%20FILME-STRETCH" target="_blank">Solicitar Orçamento</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Informações de Atendimento e Entrega -->
+            <div class="info-box" style="background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); color: white;">
+                <h3 style="color: white;">Atendimento e Entregas</h3>
+                <p style="color: rgba(255,255,255,0.95); margin-bottom: 1rem;">A Atacamix atende com qualidade e agilidade as seguintes regiões:</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                    <div>
+                        <h4 style="color: white; margin-bottom: 0.5rem;">📍 São Paulo Capital</h4>
+                        <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;">Atendemos toda a capital de São Paulo com entrega rápida e pontual. Prazos de entrega de 3 a 5 dias úteis.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 0.5rem;">📍 Grande São Paulo</h4>
+                        <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;">Região metropolitana completa incluindo ABC, Guarulhos, Osasco e demais municípios. Prazos de 5 a 7 dias úteis.</p>
+                    </div>
+                    <div>
+                        <h4 style="color: white; margin-bottom: 0.5rem;">📍 Grande Campinas</h4>
+                        <p style="color: rgba(255,255,255,0.9); font-size: 0.95rem;">Campinas e região metropolitana. Entregas rápidas com prazos de 3 a 5 dias úteis.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.2);">
+                    <h4 style="color: white; margin-bottom: 1rem;">Como funciona:</h4>
+                    <ul style="color: rgba(255,255,255,0.9);">
+                        <li><strong>Solicite seu orçamento</strong> através do formulário ou WhatsApp</li>
+                        <li><strong>Receba a proposta</strong> em até 24 horas úteis</li>
+                        <li><strong>Aprove o pedido</strong> e aguarde a confecção (quando necessário)</li>
+                        <li><strong>Receba sua entrega</strong> no prazo combinado</li>
+                    </ul>
+                </div>
+
+                <div style="margin-top: 1.5rem; text-align: center;">
+                    <p style="color: rgba(255,255,255,0.95); margin-bottom: 1rem;"><strong>Pedidos em atacado têm condições especiais de preço e prazo!</strong></p>
+                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento%20em%20atacado." class="btn btn-accent" target="_blank" style="display: inline-block;">Solicitar Orçamento no WhatsApp</a>
+                </div>
+            </div>
+
+            <!-- CTA Final -->
+            <div class="catalogo-cta">
+                <h2>Não encontrou o produto ideal?</h2>
+                <p>Entre em contato conosco! Trabalhamos com soluções personalizadas para atender suas necessidades específicas.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem;">
+                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." class="btn btn-accent" target="_blank">Falar no WhatsApp</a>
+                    <a href="orcamento.html" class="btn btn-primary">Preencher Formulário</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix" style="max-width: 100%;">
+                    </div>
+                    <h3>Atacamix</h3>
+                    <p>Embalagens de qualidade para seu negócio crescer.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>
+                            <strong>Endereço:</strong><br>
+                            Rua das Madressilvas, 115<br>
+                            Jardim das Bandeiras<br>
+                            Campinas - SP, CEP: 13050-073
+                        </li>
+                        <li>
+                            <strong>WhatsApp:</strong><br>
+                            <a href="https://wa.me/551934444444" target="_blank">(19) 3444-4444</a>
+                        </li>
+                        <li>
+                            <strong>E-mail:</strong><br>
+                            <a href="mailto:contato@atacamix.com">contato@atacamix.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html">Orçamento</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>CNPJ: 50.445.934/0001-05 | Mavi Comércio de Impressos Gráficos e Papelaria Ltda. (Atacamix). © 2024. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Fixo -->
+    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/>
+        </svg>
+        <span>Fale conosco</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

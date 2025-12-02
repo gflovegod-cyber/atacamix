@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saiba tudo sobre atendimento, entrega, pagamento e garantias da Atacamix. Informações completas para nossos clientes.">
+    <title>Atendimento e Serviços - Atacamix</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .servico-section {
+            padding: 3rem 0;
+        }
+        .servico-section h2 {
+            font-family: var(--font-heading);
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            margin-top: 3rem;
+        }
+        .servico-section h2:first-child {
+            margin-top: 0;
+        }
+        .servico-section h3 {
+            font-family: var(--font-heading);
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            margin-top: 2rem;
+        }
+        .servico-section p {
+            line-height: 1.8;
+            color: var(--medium);
+            margin-bottom: 1rem;
+        }
+        .servico-section ul {
+            margin: 1rem 0;
+            padding-left: 2rem;
+        }
+        .servico-section li {
+            margin-bottom: 0.5rem;
+            line-height: 1.8;
+            color: var(--medium);
+        }
+        .info-box {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border-left: 4px solid var(--primary);
+        }
+        .info-box h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+        .canal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .canal-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .canal-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .canal-card h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-heading);
+        }
+        .prazo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .prazo-card {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .prazo-card h4 {
+            color: white;
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+        .prazo-card .prazo-numero {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        .pagamento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .pagamento-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        .pagamento-card h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-family: var(--font-heading);
+        }
+        .sentimento-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .sentimento-card {
+            background: linear-gradient(135deg, var(--accent) 0%, #FF8C5A 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+        }
+        .sentimento-card h4 {
+            color: white;
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+        .sentimento-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .sentimento-card li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .sentimento-card li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            font-weight: 700;
+        }
+        .visao-timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+        .visao-item {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--primary);
+        }
+        .visao-item h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-family: var(--font-heading);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix - Embalagens de Qualidade" style="max-width: 200px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'; this.nextElementSibling.nextElementSibling.style.display='inline';">
+                        <span class="logo-icon" style="display: none;">📦</span>
+                        <span class="logo-text" style="display: none;">ATACAMIX</span>
+                    </a>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="produtos-detalhados.html">Produtos Detalhados</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="atendimento-servicos.html" class="active">Atendimento</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html" class="btn-nav">Orçamento</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Atendimento e Serviços</h1>
+            <p>Tudo que você precisa saber sobre como trabalhamos</p>
+        </div>
+    </section>
+
+    <!-- Conteúdo -->
+    <section class="servico-section">
+        <div class="container" style="max-width: 1000px;">
+            
+            <!-- 1. Atendimento -->
+            <h2>1. Como Funciona o Atendimento e Suporte ao Cliente</h2>
+            
+            <p>Olá! Se você está lendo isso, provavelmente está pensando em trabalhar conosco. Deixa eu te contar como funciona nosso atendimento - porque acreditamos que um bom relacionamento começa desde o primeiro contato.</p>
+
+            <h3>Atendimento Personalizado e Humano</h3>
+            <p>Aqui na Atacamix, você não vai falar com robôs ou sistemas automatizados. Quando você entra em contato conosco, seja por WhatsApp, e-mail ou telefone, você fala com pessoas reais que realmente se importam com suas necessidades.</p>
+            <p>Nossa equipe é treinada para não apenas vender, mas para entender o que você precisa. Fazemos perguntas relevantes, ouvimos suas dúvidas e trabalhamos junto com você para encontrar a melhor solução. Não somos apenas vendedores - somos consultores em embalagens.</p>
+
+            <h3>Canais de Atendimento</h3>
+            <div class="canal-grid">
+                <div class="canal-card">
+                    <div class="canal-icon">📱</div>
+                    <h4>WhatsApp</h4>
+                    <p><strong>(19) 3444-4444</strong></p>
+                    <p>Atendimento rápido e direto. Resposta em até 2 horas durante horário comercial.</p>
+                </div>
+                <div class="canal-card">
+                    <div class="canal-icon">✉️</div>
+                    <h4>E-mail</h4>
+                    <p><strong>contato@atacamix.com</strong></p>
+                    <p>Para solicitações detalhadas. Resposta em até 24 horas úteis.</p>
+                </div>
+                <div class="canal-card">
+                    <div class="canal-icon">📞</div>
+                    <h4>Telefone</h4>
+                    <p><strong>(19) 3444-4444</strong></p>
+                    <p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4>O Que Você Pode Esperar</h4>
+                <ul>
+                    <li><strong>Na Primeira Consulta:</strong> Vamos entender suas necessidades, apresentar opções e explicar diferenças. Você não vai se sentir pressionado.</li>
+                    <li><strong>Durante o Pedido:</strong> Você recebe orçamento claro, todas as informações são transparentes e pode tirar dúvidas a qualquer momento.</li>
+                    <li><strong>Após a Entrega:</strong> Verificamos se tudo chegou conforme esperado e estamos disponíveis para qualquer dúvida.</li>
+                </ul>
+            </div>
+
+            <!-- 2. Regiões e Frete -->
+            <h2>2. Quais Regiões Entregam e Como Funciona o Frete</h2>
+
+            <h3>Áreas de Atendimento</h3>
+            <div class="prazo-grid">
+                <div class="prazo-card">
+                    <h4>São Paulo Capital</h4>
+                    <p>Toda a capital de São Paulo com entregas rápidas e pontuais.</p>
+                </div>
+                <div class="prazo-card">
+                    <h4>Grande São Paulo</h4>
+                    <p>Região metropolitana completa incluindo ABC, Guarulhos, Osasco e demais municípios.</p>
+                </div>
+                <div class="prazo-card">
+                    <h4>Grande Campinas</h4>
+                    <p>Campinas e região metropolitana com entregas rápidas e eficientes.</p>
+                </div>
+            </div>
+
+            <h3>Como Funciona o Frete</h3>
+            <div class="info-box">
+                <h4>Informações sobre Frete</h4>
+                <ul>
+                    <li><strong>Cálculo:</strong> Baseado em localização, peso, volume e urgência</li>
+                    <li><strong>Transparência:</strong> Valor do frete informado junto com o orçamento, sem surpresas</li>
+                    <li><strong>Condições Especiais:</strong> Pedidos em grande volume podem ter condições diferenciadas</li>
+                    <li><strong>Rastreamento:</strong> Você acompanha seu pedido desde a saída até a entrega</li>
+                </ul>
+            </div>
+
+            <p><strong>Não Atendemos Sua Região?</strong> Entre em contato mesmo assim. Podemos avaliar a viabilidade de entrega ou encontrar uma solução alternativa.</p>
+
+            <!-- 3. Prazos -->
+            <h2>3. Prazo Médio de Entrega</h2>
+
+            <p>Uma das coisas que mais valorizamos aqui na Atacamix é cumprir o que prometemos. Por isso, trabalhamos com prazos realistas - preferimos ser honestos e entregar antes do prazo do que prometer algo que não podemos cumprir.</p>
+
+            <h3>Prazos por Tipo de Produto</h3>
+            <div class="info-box">
+                <h4>Produtos em Estoque (Padrão)</h4>
+                <ul>
+                    <li><strong>São Paulo Capital:</strong> 3 a 5 dias úteis</li>
+                    <li><strong>Grande São Paulo:</strong> 5 a 7 dias úteis</li>
+                    <li><strong>Grande Campinas:</strong> 3 a 5 dias úteis</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h4>Produtos Personalizados</h4>
+                <ul>
+                    <li><strong>Prazo de Produção:</strong> 15 a 30 dias úteis (após aprovação do design)</li>
+                    <li><strong>Prazo de Entrega:</strong> Adicionar 3 a 5 dias úteis após produção</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h4>Compromisso com Prazos</h4>
+                <p>Quando combinamos um prazo, ele é sagrado. Se, por algum motivo imprevisto, houver atraso, você é informado imediatamente e trabalhamos para minimizar o impacto. Transparência sempre.</p>
+            </div>
+
+            <!-- 4. Pagamento -->
+            <h2>4. Formas de Pagamento Aceitas</h2>
+
+            <p>Entendemos que cada empresa tem sua forma de trabalhar financeiramente. Por isso, oferecemos opções flexíveis de pagamento que se adaptam às suas necessidades.</p>
+
+            <h3>Formas de Pagamento</h3>
+            <div class="pagamento-grid">
+                <div class="pagamento-card">
+                    <h4>À Vista</h4>
+                    <ul>
+                        <li>Boleto bancário (com desconto)</li>
+                        <li>Transferência/PIX (com desconto)</li>
+                        <li>Dinheiro (retirada)</li>
+                    </ul>
+                </div>
+                <div class="pagamento-card">
+                    <h4>Parcelado</h4>
+                    <ul>
+                        <li>Cartão de crédito (até 12x)</li>
+                        <li>Boleto parcelado</li>
+                        <li>Cheque (clientes cadastrados)</li>
+                    </ul>
+                </div>
+                <div class="pagamento-card">
+                    <h4>Condições Especiais</h4>
+                    <ul>
+                        <li>Grandes volumes</li>
+                        <li>Clientes frequentes</li>
+                        <li>Empresas (negociação)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4>Segurança e Transparência</h4>
+                <ul>
+                    <li>Trabalhamos apenas com meios de pagamento seguros</li>
+                    <li>Seus dados financeiros são tratados com total segurança</li>
+                    <li>Todas as condições são claras no orçamento</li>
+                    <li>Sem letras miúdas ou surpresas</li>
+                </ul>
+            </div>
+
+            <!-- 5. Garantia -->
+            <h2>5. Garantia, Política de Troca e Segurança no Pedido</h2>
+
+            <h3>Nossa Garantia de Qualidade</h3>
+            <p>Quando você compra conosco, você tem a garantia de que os produtos atendem às especificações informadas, a qualidade é exatamente o que prometemos, e se houver qualquer problema, resolvemos juntos.</p>
+
+            <div class="info-box">
+                <h4>Política de Qualidade</h4>
+                <ul>
+                    <li><strong>Garantia de Conformidade:</strong> Se o produto não estiver conforme o combinado, você tem direito a troca imediata ou reembolso</li>
+                    <li><strong>Garantia de Qualidade:</strong> Produtos com defeito de fabricação são trocados imediatamente</li>
+                    <li><strong>Prazo:</strong> Você tem até 7 dias após o recebimento para comunicar qualquer problema</li>
+                </ul>
+            </div>
+
+            <h3>Segurança no Pedido</h3>
+            <ul>
+                <li><strong>Rastreamento:</strong> Você recebe informações de rastreamento e pode acompanhar seu pedido</li>
+                <li><strong>Confirmação:</strong> Confirmamos recebimento do pedido e enviamos confirmação de pagamento</li>
+                <li><strong>Documentação:</strong> Você recebe nota fiscal e todos os documentos necessários</li>
+                <li><strong>Proteção:</strong> Trabalhamos com transportadoras confiáveis e produtos são embalados adequadamente</li>
+            </ul>
+
+            <div class="info-box">
+                <h4>Nossa Filosofia</h4>
+                <p>Acreditamos que problemas podem acontecer, mas o que importa é como resolvemos. Nossa política é sempre resolver de forma justa e rápida. Queremos que você se sinta seguro comprando conosco.</p>
+            </div>
+
+            <!-- 6. Como Queremos que o Cliente se Sinta -->
+            <h2>6. Como Queremos que Você se Sinta ao Comprar Conosco</h2>
+
+            <p>Quando você compra com a Atacamix, queremos que você se sinta:</p>
+
+            <div class="sentimento-grid">
+                <div class="sentimento-card">
+                    <h4>Confiante</h4>
+                    <ul>
+                        <li>Transparência em tudo</li>
+                        <li>Cumprimos o que prometemos</li>
+                        <li>Você sabe exatamente o que está comprando</li>
+                        <li>Sem surpresas desagradáveis</li>
+                    </ul>
+                </div>
+                <div class="sentimento-card">
+                    <h4>Valorizado</h4>
+                    <ul>
+                        <li>Ouvido e compreendido</li>
+                        <li>Tratado com respeito</li>
+                        <li>Parte de uma parceria</li>
+                        <li>Importante para nós</li>
+                    </ul>
+                </div>
+                <div class="sentimento-card">
+                    <h4>Economizando</h4>
+                    <ul>
+                        <li>Preços justos e competitivos</li>
+                        <li>Trabalhamos com atacado</li>
+                        <li>Sem custos escondidos</li>
+                        <li>Bom custo-benefício</li>
+                    </ul>
+                </div>
+                <div class="sentimento-card">
+                    <h4>Tranquilo</h4>
+                    <ul>
+                        <li>Pedido em boas mãos</li>
+                        <li>Dúvidas respondidas rapidamente</li>
+                        <li>Problemas resolvidos juntos</li>
+                        <li>Suporte sempre disponível</li>
+                    </ul>
+                </div>
+                <div class="sentimento-card">
+                    <h4>Bem Atendido</h4>
+                    <ul>
+                        <li>Bem recebido desde o início</li>
+                        <li>Compreendido em suas necessidades</li>
+                        <li>Ajudado a encontrar soluções</li>
+                        <li>Acompanhado durante todo processo</li>
+                    </ul>
+                </div>
+                <div class="sentimento-card">
+                    <h4>Satisfeito</h4>
+                    <ul>
+                        <li>Produtos de qualidade</li>
+                        <li>Bem atendido</li>
+                        <li>Bom negócio</li>
+                        <li>Quer trabalhar conosco novamente</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 7. Visão de Futuro -->
+            <h2>7. Visão de Futuro da Atacamix</h2>
+
+            <p>Deixa eu te contar sobre nossos planos e sonhos para o futuro da Atacamix. Porque quando você trabalha conosco, você não está apenas comprando embalagens - está fazendo parte da nossa jornada de crescimento.</p>
+
+            <div class="visao-timeline">
+                <div class="visao-item">
+                    <h4>Expansão Geográfica</h4>
+                    <p><strong>Curto Prazo (2 anos):</strong> Expandir para mais regiões de São Paulo, aumentar presença na Grande Campinas e melhorar logística para entregas ainda mais rápidas.</p>
+                    <p><strong>Médio Prazo (3-5 anos):</strong> Atender todo o estado de São Paulo, expandir para outros estados do Sudeste e tornar-nos referência regional em embalagens.</p>
+                </div>
+
+                <div class="visao-item">
+                    <h4>Expansão de Produtos</h4>
+                    <p>Ampliar nossa linha com novos tipos de embalagens, desenvolver soluções específicas para diferentes segmentos e buscar constantemente novas tecnologias e materiais mais sustentáveis.</p>
+                </div>
+
+                <div class="visao-item">
+                    <h4>Melhoria Contínua</h4>
+                    <p>Sempre melhorar nossos processos, otimizar prazos e eficiência, investir em tecnologia para melhor atendimento, manter e elevar padrões de qualidade e continuar investindo em treinamento da equipe.</p>
+                </div>
+
+                <div class="visao-item">
+                    <h4>Sustentabilidade</h4>
+                    <p>Buscar constantemente materiais mais sustentáveis, oferecer mais opções recicláveis e reutilizáveis, educar sobre uso consciente e contribuir para um futuro mais sustentável.</p>
+                </div>
+
+                <div class="visao-item">
+                    <h4>Tecnologia e Inovação</h4>
+                    <p>Melhorar nossos sistemas e processos digitais, facilitar ainda mais a experiência de compra, automatizar processos para ser mais eficiente e manter a qualidade humana no atendimento.</p>
+                </div>
+
+                <div class="visao-item">
+                    <h4>Nossa Visão</h4>
+                    <p>Queremos ser muito mais do que uma distribuidora de embalagens. Queremos ser referência em qualidade, parceiro estratégico para empresas, empresa reconhecida pela excelência no atendimento e líder em inovação e soluções sustentáveis.</p>
+                </div>
+            </div>
+
+            <div class="info-box" style="background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); color: white; border: none;">
+                <h4 style="color: white;">Você Faz Parte Desse Futuro</h4>
+                <p style="color: rgba(255,255,255,0.95);">Quando você trabalha conosco, você não está apenas comprando embalagens. Você está fazendo parte da nossa jornada de crescimento, contribuindo para nosso desenvolvimento e construindo uma parceria de longo prazo.</p>
+                <p style="color: rgba(255,255,255,0.95); margin-top: 1rem;"><strong>Compromisso:</strong> Não importa o quanto cresçamos, nosso compromisso permanece o mesmo: qualidade sempre em primeiro lugar, atendimento personalizado, preços justos, cumprimento de prazos e respeito e profissionalismo.</p>
+            </div>
+
+            <!-- CTA Final -->
+            <div class="cta-sobre" style="margin-top: 4rem;">
+                <h2>Pronto para Trabalhar Conosco?</h2>
+                <p>Espero que essas informações tenham te ajudado a entender melhor como trabalhamos. Nosso objetivo é simples: ser o melhor parceiro possível para suas necessidades em embalagens.</p>
+                <div class="cta-buttons">
+                    <a href="orcamento.html" class="btn btn-primary">Solicitar orçamento</a>
+                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento." class="btn btn-accent" target="_blank">Falar no WhatsApp</a>
+                    <a href="contato.html" class="btn btn-secondary">Fale conosco</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix" style="max-width: 100%;">
+                    </div>
+                    <h3>Atacamix</h3>
+                    <p>Embalagens de qualidade para seu negócio crescer.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>
+                            <strong>Endereço:</strong><br>
+                            Rua das Madressilvas, 115<br>
+                            Jardim das Bandeiras<br>
+                            Campinas - SP, CEP: 13050-073
+                        </li>
+                        <li>
+                            <strong>WhatsApp:</strong><br>
+                            <a href="https://wa.me/551934444444" target="_blank">(19) 3444-4444</a>
+                        </li>
+                        <li>
+                            <strong>E-mail:</strong><br>
+                            <a href="mailto:contato@atacamix.com">contato@atacamix.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="produtos-detalhados.html">Produtos Detalhados</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="atendimento-servicos.html">Atendimento</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html">Orçamento</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>CNPJ: 50.445.934/0001-05 | Mavi Comércio de Impressos Gráficos e Papelaria Ltda. (Atacamix). © 2024. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Fixo -->
+    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/>
+        </svg>
+        <span>Fale conosco</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

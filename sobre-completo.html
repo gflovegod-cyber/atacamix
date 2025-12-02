@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a história da Atacamix. Empresa especializada em embalagens de qualidade. Nossa trajetória, valores e compromisso com você.">
+    <title>Sobre a Atacamix - Nossa História e Valores</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .historia-timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+        .timeline-item {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 50px;
+            bottom: -50px;
+            width: 2px;
+            background: var(--light);
+        }
+        .timeline-item:last-child::before {
+            display: none;
+        }
+        .timeline-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 1;
+        }
+        .timeline-content {
+            flex: 1;
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 12px;
+        }
+        .timeline-content h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .valores-destaque {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .valor-destaque-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .valor-destaque-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+        }
+        .valor-destaque-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .diferenciais-detalhados {
+            background: var(--light);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+        }
+        .diferencial-detalhe {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            align-items: start;
+        }
+        .diferencial-detalhe:last-child {
+            margin-bottom: 0;
+        }
+        .diferencial-numero {
+            width: 80px;
+            height: 80px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 700;
+            font-family: var(--font-heading);
+        }
+        .conquista-box {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 3rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+            text-align: center;
+        }
+        .conquista-box h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        .conquista-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .stat-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            font-family: var(--font-heading);
+            margin-bottom: 0.5rem;
+        }
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        @media (max-width: 768px) {
+            .timeline-item {
+                flex-direction: column;
+            }
+            .timeline-item::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix - Embalagens de Qualidade" style="max-width: 200px;" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'; this.nextElementSibling.nextElementSibling.style.display='inline';">
+                        <span class="logo-icon" style="display: none;">📦</span>
+                        <span class="logo-text" style="display: none;">ATACAMIX</span>
+                    </a>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html" class="active">Nossa História</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html" class="btn-nav">Orçamento</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nossa História</h1>
+            <p>Conheça quem somos, de onde viemos e para onde vamos</p>
+        </div>
+    </section>
+
+    <!-- História Completa -->
+    <section class="sobre-section">
+        <div class="container">
+            <!-- Introdução -->
+            <div style="max-width: 900px; margin: 0 auto 4rem auto; text-align: center;">
+                <h2 style="font-family: var(--font-heading); color: var(--primary); margin-bottom: 1rem;">Olá, somos a Atacamix</h2>
+                <p style="font-size: 1.2rem; color: var(--medium); line-height: 1.8;">
+                    Se você está aqui, provavelmente está procurando um fornecedor de embalagens confiável, com preços justos e que realmente entende as necessidades do seu negócio. É exatamente isso que oferecemos, e queremos que você conheça nossa história para entender por que podemos ser o parceiro ideal para você.
+                </p>
+            </div>
+
+            <!-- Como e Quando Começou -->
+            <div class="historia-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">📅</div>
+                    <div class="timeline-content">
+                        <h3>Como e Quando a Atacamix Começou</h3>
+                        <p style="line-height: 1.8; margin-bottom: 1rem;">
+                            A Atacamix nasceu em <strong>abril de 2023</strong>, em Campinas, no estado de São Paulo, no bairro Jardim das Bandeiras. Mas nossa história começou muito antes disso, quando identificamos uma necessidade real no mercado: empresas e lojistas precisavam de um fornecedor de embalagens que fosse além de apenas vender produtos.
+                        </p>
+                        <p style="line-height: 1.8; margin-bottom: 1rem;">
+                            Percebemos que muitos negócios enfrentavam dificuldades para encontrar embalagens de qualidade a preços justos, com atendimento personalizado e entregas pontuais. Foi então que decidimos criar a Atacamix, não apenas como mais uma distribuidora, mas como uma <strong>parceira de verdade</strong> para quem precisa de soluções em embalagens.
+                        </p>
+                        <p style="line-height: 1.8;">
+                            Começamos pequenos, mas com uma visão grande: ser referência em qualidade, preço justo e atendimento diferenciado. Hoje, atendemos São Paulo, Grande São Paulo e Grande Campinas, sempre mantendo o mesmo compromisso que tínhamos no primeiro dia.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Por que Embalagens -->
+                <div class="timeline-item">
+                    <div class="timeline-icon">💡</div>
+                    <div class="timeline-content">
+                        <h3>Por Que Escolhemos Trabalhar com Embalagens?</h3>
+                        <p style="line-height: 1.8; margin-bottom: 1rem;">
+                            A escolha pelo segmento de embalagens não foi por acaso. Embalagens são muito mais do que simples recipientes - elas são a <strong>primeira impressão</strong> que seu cliente tem do seu produto, a proteção que garante que tudo chegue intacto, e muitas vezes, o diferencial que faz seu negócio se destacar.
+                        </p>
+                        <p style="line-height: 1.8; margin-bottom: 1rem;">
+                            Trabalhamos com embalagens porque acreditamos que cada produto merece ser apresentado e protegido da melhor forma possível. Seja uma sacola plástica que carrega as compras do cliente, um envelope que protege um documento importante, ou uma caixa que transporta um produto frágil - cada embalagem tem um propósito e uma responsabilidade.
+                        </p>
+                        <p style="line-height: 1.8;">
+                            Além disso, vimos no mercado de embalagens uma oportunidade de fazer a diferença: oferecer qualidade sem complicar, preços justos sem abrir mão da excelência, e um atendimento que realmente entende as necessidades de cada cliente. É isso que nos move todos os dias.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Valores -->
+            <div style="margin: 4rem 0;">
+                <h2 class="section-title">Nossos Valores</h2>
+                <p class="section-subtitle">Os princípios que guiam cada decisão e ação da nossa empresa</p>
+                
+                <div class="valores-destaque">
+                    <div class="valor-destaque-card">
+                        <div class="valor-destaque-icon">✓</div>
+                        <h3>Qualidade</h3>
+                        <p>Não negociamos qualidade. Trabalhamos apenas com materiais de primeira linha e processos que garantem produtos duradouros e confiáveis.</p>
+                    </div>
+                    <div class="valor-destaque-card">
+                        <div class="valor-destaque-icon">🤝</div>
+                        <h3>Transparência</h3>
+                        <p>Comunicação clara e honesta em todas as relações. Sem surpresas, sem letras miúdas. O que prometemos, cumprimos.</p>
+                    </div>
+                    <div class="valor-destaque-card">
+                        <div class="valor-destaque-icon">⚡</div>
+                        <h3>Agilidade</h3>
+                        <p>Entendemos que tempo é dinheiro. Por isso, trabalhamos com prazos realistas e sempre cumprimos o que foi combinado.</p>
+                    </div>
+                    <div class="valor-destaque-card">
+                        <div class="valor-destaque-icon">💼</div>
+                        <h3>Compromisso</h3>
+                        <p>Quando assumimos um compromisso, ele se torna nossa prioridade. Seu sucesso é nosso sucesso.</p>
+                    </div>
+                    <div class="valor-destaque-card">
+                        <div class="valor-destaque-icon">💰</div>
+                        <h3>Preço Justo</h3>
+                        <p>Acreditamos em preços justos para ambos os lados. Você paga um valor adequado e recebe qualidade equivalente.</p>
+                    </div>
+                    <div class="valor-destaque-card">
+                        <div class="valor-destaque-icon">👥</div>
+                        <h3>Atendimento Personalizado</h3>
+                        <p>Cada cliente é único. Por isso, oferecemos soluções sob medida, não apenas produtos prontos.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- O Que Nos Torna Diferentes -->
+            <div class="diferenciais-detalhados">
+                <h2 class="section-title" style="color: var(--primary);">O Que Nos Torna Diferentes?</h2>
+                <p class="section-subtitle" style="color: var(--medium);">Não somos apenas mais um fornecedor. Somos seu parceiro estratégico em embalagens.</p>
+
+                <div class="diferencial-detalhe">
+                    <div class="diferencial-numero">1</div>
+                    <div>
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Foco no Atacado com Preços Justos</h3>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Trabalhamos especialmente com atacado, o que nos permite oferecer preços competitivos sem abrir mão da qualidade. Entendemos que cada real economizado faz diferença no seu negócio, e por isso negociamos condições que realmente valem a pena.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="diferencial-detalhe">
+                    <div class="diferencial-numero">2</div>
+                    <div>
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Atendimento Realmente Personalizado</h3>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Não somos uma máquina de vender. Quando você entra em contato conosco, você fala com pessoas reais que realmente se importam com suas necessidades. Analisamos seu caso, sugerimos soluções e trabalhamos juntos para encontrar a melhor opção para seu negócio.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="diferencial-detalhe">
+                    <div class="diferencial-numero">3</div>
+                    <div>
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Qualidade Testada e Comprovada</h3>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Trabalhamos apenas com fornecedores confiáveis e materiais de primeira linha. Cada produto que oferecemos passa por nosso controle de qualidade. Não vendemos o que não usaríamos em nosso próprio negócio.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="diferencial-detalhe">
+                    <div class="diferencial-numero">4</div>
+                    <div>
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Transparência Total</h3>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Sem surpresas desagradáveis. Quando você solicita um orçamento, recebe todas as informações claras: preço, prazo, condições de pagamento. Não escondemos custos adicionais ou complicamos o processo.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="diferencial-detalhe">
+                    <div class="diferencial-numero">5</div>
+                    <div>
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Compromisso com Prazos</h3>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Sabemos o quanto é frustrante quando um fornecedor atrasa uma entrega. Por isso, quando combinamos um prazo, ele é sagrado. Trabalhamos com prazos realistas e sempre cumprimos o que prometemos.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="diferencial-detalhe">
+                    <div class="diferencial-numero">6</div>
+                    <div>
+                        <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Soluções Sob Medida</h3>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Não oferecemos apenas produtos prontos. Se você precisa de algo específico, personalizado ou com características especiais, trabalhamos para encontrar ou criar a solução ideal para você.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Como Garantimos Qualidade, Preço e Atendimento -->
+            <div style="margin: 4rem 0;">
+                <h2 class="section-title">Como Garantimos Qualidade, Preço Justo e Atendimento</h2>
+                
+                <div style="max-width: 900px; margin: 0 auto;">
+                    <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem; font-family: var(--font-heading);">✓ Qualidade Garantida</h3>
+                        <p style="line-height: 1.8; color: var(--medium); margin-bottom: 1rem;">
+                            Nossa qualidade começa na escolha dos fornecedores. Trabalhamos apenas com parceiros que compartilham nossos padrões de excelência. Todos os produtos passam por nosso controle de qualidade antes de serem oferecidos aos clientes.
+                        </p>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Além disso, utilizamos materiais de primeira linha - polietileno de alta densidade para sacolas, papel kraft de gramatura adequada para envelopes, e assim por diante. Não cortamos custos na qualidade porque sabemos que isso impacta diretamente na experiência do seu cliente final.
+                        </p>
+                    </div>
+
+                    <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem; font-family: var(--font-heading);">💰 Preço Justo</h3>
+                        <p style="line-height: 1.8; color: var(--medium); margin-bottom: 1rem;">
+                            Trabalhamos com atacado, o que nos permite negociar melhores condições com fornecedores e repassar essa vantagem para você. Nossos preços são competitivos porque entendemos que cada centavo economizado faz diferença no seu negócio.
+                        </p>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Não trabalhamos com preços fixos na tabela porque cada cliente tem necessidades diferentes. Por isso, cada orçamento é personalizado, considerando volume, frequência de compra e especificidades do pedido. Dessa forma, você paga um preço justo pelo que realmente precisa.
+                        </p>
+                    </div>
+
+                    <div style="background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem; font-family: var(--font-heading);">🤝 Atendimento Diferenciado</h3>
+                        <p style="line-height: 1.8; color: var(--medium); margin-bottom: 1rem;">
+                            Nosso atendimento começa antes mesmo da venda. Quando você entra em contato, nossa equipe está pronta para entender suas necessidades, fazer perguntas relevantes e sugerir soluções que realmente façam sentido para seu negócio.
+                        </p>
+                        <p style="line-height: 1.8; color: var(--medium); margin-bottom: 1rem;">
+                            Respondemos orçamentos em até 24 horas úteis, mantemos você informado sobre o status do pedido, e estamos sempre disponíveis para tirar dúvidas ou resolver qualquer questão. Não somos apenas vendedores - somos consultores em embalagens.
+                        </p>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            E o mais importante: tratamos cada cliente com respeito e profissionalismo, independente do tamanho do pedido. Seu negócio é importante para nós, seja você um pequeno lojista ou uma grande empresa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conquistas e Expansão -->
+            <div class="conquista-box">
+                <h3>Nossa Trajetória em Números</h3>
+                <p style="opacity: 0.95; margin-bottom: 2rem;">
+                    Em pouco tempo, já conquistamos a confiança de diversos clientes e expandimos nossa área de atuação. Veja alguns números que nos orgulham:
+                </p>
+                
+                <div class="conquista-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2023</div>
+                        <div class="stat-label">Ano de Fundação</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Regiões Atendidas</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24h</div>
+                        <div class="stat-label">Tempo de Resposta</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Compromisso com Qualidade</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Curiosidades e História Marcante -->
+            <div style="margin: 4rem 0;">
+                <h2 class="section-title">Uma História de Crescimento Constante</h2>
+                
+                <div style="max-width: 900px; margin: 0 auto;">
+                    <div style="background: var(--light); padding: 2rem; border-radius: 12px; margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem; font-family: var(--font-heading);">📈 Nossa Expansão</h3>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Começamos atendendo apenas a região de Campinas e bairros próximos, como o Jardim das Bandeiras. Mas a qualidade do nosso atendimento e a confiança que construímos com nossos primeiros clientes nos levou a expandir. Hoje, atendemos toda a Grande São Paulo e Grande Campinas, sempre mantendo o mesmo padrão de qualidade e compromisso.
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light); padding: 2rem; border-radius: 12px; margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem; font-family: var(--font-heading);">🎯 Nossa Maior Conquista</h3>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Nossa maior conquista não é um número ou um prêmio - é a <strong>confiança dos nossos clientes</strong>. Saber que empresas confiam na Atacamix para algo tão importante quanto suas embalagens nos motiva todos os dias a fazer melhor.
+                        </p>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Temos clientes que começaram conosco no primeiro mês e continuam até hoje. Outros que nos indicam para parceiros e amigos. Essa fidelidade é o que realmente nos orgulha e prova que estamos no caminho certo.
+                        </p>
+                    </div>
+
+                    <div style="background: var(--light); padding: 2rem; border-radius: 12px;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem; font-family: var(--font-heading);">💡 O Que Aprendemos</h3>
+                        <p style="line-height: 1.8; color: var(--medium); margin-bottom: 1rem;">
+                            Em pouco mais de um ano de operação, aprendemos muito. Aprendemos que cada cliente é único e que soluções personalizadas fazem toda a diferença. Aprendemos que qualidade e preço justo não são opostos - podem e devem andar juntos.
+                        </p>
+                        <p style="line-height: 1.8; color: var(--medium);">
+                            Mas principalmente, aprendemos que o sucesso não vem de grandes gestos, mas de pequenos compromissos cumpridos todos os dias: responder um e-mail rapidamente, entregar no prazo, ser transparente, tratar cada cliente com respeito. É assim que construímos relacionamentos duradouros.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Missão, Visão e Valores -->
+            <div style="margin: 4rem 0;">
+                <h2 class="section-title">Missão, Visão e Valores</h2>
+                
+                <div class="valores-grid">
+                    <div class="valor-card">
+                        <h3>Nossa Missão</h3>
+                        <p>
+                            Fornecer embalagens de qualidade que protegem produtos e agregam valor aos negócios dos nossos clientes, sempre com preços justos, entrega pontual e atendimento personalizado. Queremos ser mais do que um fornecedor - queremos ser o parceiro que você pode confiar.
+                        </p>
+                    </div>
+                    <div class="valor-card">
+                        <h3>Nossa Visão</h3>
+                        <p>
+                            Ser referência em soluções de embalagens na região, reconhecida pela qualidade dos produtos, excelência no atendimento e compromisso genuíno com o sucesso dos nossos clientes. Queremos crescer junto com você, sempre mantendo nossos valores e princípios.
+                        </p>
+                    </div>
+                    <div class="valor-card">
+                        <h3>Nossos Valores</h3>
+                        <ul>
+                            <li><strong>Qualidade:</strong> Não negociamos excelência</li>
+                            <li><strong>Transparência:</strong> Comunicação clara e honesta</li>
+                            <li><strong>Compromisso:</strong> Cumprimos o que prometemos</li>
+                            <li><strong>Preço Justo:</strong> Valor adequado para ambos</li>
+                            <li><strong>Atendimento:</strong> Personalizado e humano</li>
+                            <li><strong>Respeito:</strong> Com clientes, fornecedores e colaboradores</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Final -->
+            <div class="cta-sobre">
+                <h2>Vamos Trabalhar Juntos?</h2>
+                <p>Se você busca um fornecedor de embalagens que realmente entende seu negócio e se compromete com seu sucesso, a Atacamix é o lugar certo.</p>
+                <p style="margin-top: 1rem; color: var(--medium);">
+                    Solicite um orçamento sem compromisso e descubra como podemos ajudar seu negócio a crescer.
+                </p>
+                <div class="cta-buttons">
+                    <a href="orcamento.html" class="btn btn-primary">Solicitar orçamento</a>
+                    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20conhecer%20mais%20sobre%20a%20Atacamix." class="btn btn-accent" target="_blank">Falar no WhatsApp</a>
+                    <a href="contato.html" class="btn btn-secondary">Fale conosco</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/Gemini_Generated_Image_m8gm1m8gm1m8gm1m.png" alt="Atacamix" style="max-width: 100%;">
+                    </div>
+                    <h3>Atacamix</h3>
+                    <p>Embalagens de qualidade para seu negócio crescer.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>
+                            <strong>Endereço:</strong><br>
+                            Rua das Madressilvas, 115<br>
+                            Jardim das Bandeiras<br>
+                            Campinas - SP, CEP: 13050-073
+                        </li>
+                        <li>
+                            <strong>WhatsApp:</strong><br>
+                            <a href="https://wa.me/551934444444" target="_blank">(19) 3444-4444</a>
+                        </li>
+                        <li>
+                            <strong>E-mail:</strong><br>
+                            <a href="mailto:contato@atacamix.com">contato@atacamix.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="catalogo-completo.html">Catálogo Completo</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="sobre-completo.html">Nossa História</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="orcamento.html">Orçamento</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>CNPJ: 50.445.934/0001-05 | Mavi Comércio de Impressos Gráficos e Papelaria Ltda. (Atacamix). © 2024. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Fixo -->
+    <a href="https://wa.me/551934444444?text=Olá!%20Gostaria%20de%20solicitar%20um%20orçamento." class="whatsapp-float" target="_blank" aria-label="Fale conosco no WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" fill="currentColor"/>
+        </svg>
+        <span>Fale conosco</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
